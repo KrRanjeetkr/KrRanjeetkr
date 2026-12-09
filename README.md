@@ -1,79 +1,112 @@
 <!--
-  HOW TO USE THIS FILE
-  1. Create a repository named EXACTLY "KrRanjeetkr".
-  2. Add this file as README.md in that repo. It will appear on your profile page.
-  3. Edit the intro, skills, and social links to match you.
-  All charts auto-update whenever someone views your profile — no setup needed.
+  PROFILE README for KrRanjeetkr
+  1. Create a PUBLIC repo named EXACTLY "KrRanjeetkr".
+  2. Add this file as README.md. It appears on github.com/KrRanjeetkr.
+  3. Edit name / skills / social links as you like.
+  Every chart & banner auto-updates on view — no maintenance.
 -->
 
-<h1 align="center">Hi 👋, I'm Ranjeet Kumar</h1>
-<h3 align="center">Full-Stack Developer · Building clean, reliable software</h3>
-
+<!-- ===== HEADER BANNER ===== -->
 <p align="center">
-  <a href="https://github.com/KrRanjeetkr?tab=followers">
-    <img src="https://img.shields.io/github/followers/KrRanjeetkr?label=Followers&style=flat&color=4f8cc9" alt="followers" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=200&section=header&text=Ranjeet%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20clean,%20reliable%20software&descSize=18&descAlignY=58" alt="header" />
+</p>
+
+<!-- ===== TYPING ANIMATION ===== -->
+<p align="center">
+  <a href="https://github.com/KrRanjeetkr">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=4F8CC9&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Turning+ideas+into+web+apps;Always+learning+new+tech+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=KrRanjeetkr&label=Profile%20views&color=4f8cc9&style=flat" alt="profile views" />
+</p>
+
+<!-- ===== BADGES ===== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KrRanjeetkr&label=Profile%20Views&color=4f8cc9&style=for-the-badge" alt="views" />
+  <a href="https://github.com/KrRanjeetkr?tab=followers">
+    <img src="https://img.shields.io/github/followers/KrRanjeetkr?label=Followers&style=for-the-badge&color=4f8cc9" alt="followers" />
+  </a>
+  <img src="https://img.shields.io/github/stars/KrRanjeetkr?label=Stars&style=for-the-badge&color=4f8cc9" alt="stars" />
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+<!-- ===== ABOUT ===== -->
+### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-- 🔭 I'm currently working on **production web applications**
-- 🌱 I'm currently learning **new tools & frameworks every day**
-- 💬 Ask me about **JavaScript, Python, and backend APIs**
-- 📫 Reach me at **r.kumar@tridenttechlabs.com**
-
----
-
-### 🛠️ Skills & Technologies
-
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-</p>
+```yaml
+name:        Ranjeet Kumar
+role:        Full-Stack Developer
+focus:       Production web applications
+learning:    New frameworks & tools, every day
+ask_me_about: JavaScript · Python · Backend APIs
+contact:     r.kumar@tridenttechlabs.com
+```
 
 ---
 
-### 📊 GitHub Stats
+<!-- ===== TECH STACK (icons) ===== -->
+### 🧰 Tech Stack
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=KrRanjeetkr&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&title_color=4f8cc9&icon_color=4f8cc9" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrRanjeetkr&layout=pie&hide_border=true&title_color=4f8cc9" alt="Top languages (pie)" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KrRanjeetkr&hide_border=true&ring=4f8cc9&fire=4f8cc9&currStreakLabel=4f8cc9" alt="GitHub streak" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,html,css,tailwind,express,mysql,mongodb,git,github,docker,vscode&perline=8" alt="skills" />
 </p>
 
 ---
 
+<!-- ===== STATS + PIE ===== -->
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=KrRanjeetkr&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&title_color=4f8cc9&icon_color=4f8cc9&bg_color=0d1117" alt="stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrRanjeetkr&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=4f8cc9&bg_color=0d1117" alt="top langs" />
+</p>
+
+<p align="center">
+  <img height="195em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrRanjeetkr&layout=pie&langs_count=8&hide_border=true&theme=tokyonight&title_color=4f8cc9&bg_color=0d1117" alt="language pie chart" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KrRanjeetkr&hide_border=true&theme=tokyonight&ring=4f8cc9&fire=4f8cc9&currStreakLabel=4f8cc9&background=0d1117" alt="streak" />
+</p>
+
+---
+
+<!-- ===== ACTIVITY GRAPH ===== -->
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KrRanjeetkr&hide_border=true&color=4f8cc9&line=4f8cc9&point=333333&area=true" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KrRanjeetkr&bg_color=0d1117&color=4f8cc9&line=4f8cc9&point=ffffff&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ---
 
-### 🔗 Connect With Me
+<!-- ===== TROPHIES ===== -->
+### 🏆 GitHub Trophies
 
-<p align="left">
-  <!-- Replace YOUR_LINKEDIN with your LinkedIn handle, or delete this LinkedIn block -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KrRanjeetkr&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4" alt="trophies" />
+</p>
+
+---
+
+<!-- ===== CONNECT ===== -->
+### 🤝 Connect With Me
+
+<p align="center">
+  <!-- Replace YOUR_LINKEDIN or delete this LinkedIn badge -->
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
   </a>
   <a href="mailto:r.kumar@tridenttechlabs.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
+  </a>
+  <a href="https://github.com/KrRanjeetkr">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" />
   </a>
 </p>
+
+<!-- ===== FOOTER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=120&section=footer" alt="footer" />
+</p>
+
+<p align="center"><i>⭐️ Thanks for visiting — feel free to explore my repositories!</i></p>
