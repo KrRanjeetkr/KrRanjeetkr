@@ -8,10 +8,11 @@
 ---
 
 ### 🧑‍💻 About Me
-- 🔭 Currently working on **[your current project]**
-- 🌱 Learning **[what you're learning]**
+- 🔭 Currently working on **[EDIT: your current project]**
+- 🌱 Currently learning **[EDIT: what you're learning]**
 - 💬 Ask me about **JavaScript, Python, React, Node.js**
-- 📫 Reach me: **your.email@example.com**
+- 📫 How to reach me: **[EDIT: your-email@example.com]**
+- ⚡ Fun fact: **[EDIT: something about you]**
 
 ---
 
@@ -25,6 +26,16 @@
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrRanjeetkr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
 </p>
+
+---
+
+### 📦 Repository Breakdown
+
+<p align="center">
+  <img src="./assets/repo-breakdown.svg" alt="Public vs Private repositories" />
+</p>
+
+> Note: Yeh image tabhi dikhegi jab "Repo Breakdown" workflow ek baar chal jaye (woh `assets/repo-breakdown.svg` banata hai).
 
 ---
 
@@ -47,3 +58,7 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=KrRanjeetkr&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
 </p>
+
+---
+
+<p align="center"><i>This README auto-updates via GitHub Actions ⚙️</i></p>
