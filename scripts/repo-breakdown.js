@@ -1,3 +1,7 @@
+// scripts/repo-breakdown.js
+// Generates assets/repo-breakdown.svg -> a donut of Public vs Private repo counts.
+// Only aggregate NUMBERS are written to the SVG. Repo names / code are never exposed.
+
 const fs = require('fs');
 const path = require('path');
 
@@ -60,7 +64,7 @@ function buildSVG({ pub, priv }) {
 
 (async () => {
   const repos = await getAllRepos();
-  const owned = repos.filter(r => !r.fork); // forks hatao; include karne ke liye yeh line hata do
+  const owned = repos.filter(r => !r.fork); // forks excluded; remove this line to include forks
   const pub = owned.filter(r => !r.private).length;
   const priv = owned.filter(r => r.private).length;
   fs.mkdirSync(path.join(process.cwd(), 'assets'), { recursive: true });
