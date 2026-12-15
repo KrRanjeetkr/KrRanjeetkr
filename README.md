@@ -37,10 +37,10 @@
 
 ---
 
-### 📈 Contribution Activity (Line Graph)
+### 📈 Commit Activity (Line Graph)
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KrRanjeetkr&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img src="./assets/commit-graph.svg" alt="commit activity line graph" />
 </p>
 
 ---
@@ -48,14 +48,6 @@
 ### 🕒 Recently Updated Projects
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
-
----
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KrRanjeetkr&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
-</p>
 
 ---
 
