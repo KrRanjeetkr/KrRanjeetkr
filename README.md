@@ -10,7 +10,7 @@
 ### 🧑‍💻 About Me
 - 🔭 Currently working on **[EDIT: your current project]**
 - 🌱 Currently learning **[EDIT: what you're learning]**
-- 💬 Ask me about **JavaScript, Python, React, Node.js**
+- 💬 Ask me about **Kotlin, Java, Android, JavaScript, React**
 - 📫 How to reach me: **[EDIT: your-email@example.com]**
 - ⚡ Fun fact: **[EDIT: something about you]**
 
@@ -19,7 +19,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrRanjeetkr&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrRanjeetkr&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=KrRanjeetkr&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
@@ -34,8 +34,6 @@
 <p align="center">
   <img src="./assets/repo-breakdown.svg" alt="Public vs Private repositories" />
 </p>
-
-> Note: Yeh image tabhi dikhegi jab "Repo Breakdown" workflow ek baar chal jaye (woh `assets/repo-breakdown.svg` banata hai).
 
 ---
 
