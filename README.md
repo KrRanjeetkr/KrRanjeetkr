@@ -47,6 +47,10 @@
 
 ### 🕒 Recently Updated Projects
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#2](https://github.com/KrRanjeetkr/expences_tracker/pull/2) in [KrRanjeetkr/expences_tracker](https://github.com/KrRanjeetkr/expences_tracker)
+2. 💪 Opened PR [#2](https://github.com/KrRanjeetkr/expences_tracker/pull/2) in [KrRanjeetkr/expences_tracker](https://github.com/KrRanjeetkr/expences_tracker)
+3. 🎉 Merged PR [#1](https://github.com/KrRanjeetkr/expences_tracker/pull/1) in [KrRanjeetkr/expences_tracker](https://github.com/KrRanjeetkr/expences_tracker)
+4. 💪 Opened PR [#1](https://github.com/KrRanjeetkr/expences_tracker/pull/1) in [KrRanjeetkr/expences_tracker](https://github.com/KrRanjeetkr/expences_tracker)
 <!--END_SECTION:activity-->
 
 ---
